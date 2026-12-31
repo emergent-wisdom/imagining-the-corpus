@@ -1,0 +1,21 @@
+{
+  "source_books": 8,
+  "transfers_per_book": 512,
+  "target_programs": 256,
+  "pure_control": 512,
+  "test_prefixes": 256,
+  "source_epochs": 5,
+  "source_batch": 128,
+  "source_lr": 0.003,
+  "target_batch": 32,
+  "target_lr": 0.0015,
+  "primary": 8,
+  "exploratory": [
+    2,
+    4,
+    16
+  ],
+  "trials": 32,
+  "math": 11001,
+  "water": 21001
+}

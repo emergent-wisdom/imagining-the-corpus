@@ -3,7 +3,8 @@
 These files contain the numerical summaries for all 16 numbered tables
 in the December 31, 2026 edition of [Imagining the Corpus](../imagining-the-corpus.pdf).
 They let a reader recalculate the estimates and intervals. All exercises were
-synthetic. The files contain no individual predictions or training code.
+synthetic. The [reproduction guide](../experiments/README.md) explains how
+to rerun the experiments, score the saved outputs and check the paper.
 
 ## Transfer across subjects
 

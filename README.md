@@ -105,6 +105,13 @@ reveal from words could leave almost no room for pictures to help.
 The full corpus-to-video pipeline, the proposed test of influence in both
 directions and the evaluation on authors’ original documents remain open.
 
+## Reproduce the experiments
+
+[Run the experiments](experiments/README.md) or check all 16 tables from
+the [published results](results/README.md). The [saved outputs](https://github.com/emergent-wisdom/imagining-the-corpus/releases/tag/v5)
+let you score the runs without retraining. The box study includes family
+scores for every reported condition and individual predictions for a subset.
+
 ## Paper
 
 - [`imagining-the-corpus.pdf`](imagining-the-corpus.pdf) — compiled preprint
@@ -123,7 +130,7 @@ latexmk -pdf -interaction=nonstopmode -halt-on-error \
 
 ## License
 
-The reusable LaTeX style material is available under the [MIT License](LICENSE).
-The paper, its source, bibliography, and documentation are available under
+The experiment code and LaTeX style are available under the [MIT License](LICENSE).
+The paper, its source, bibliography, documentation and synthetic results are available under
 [Creative Commons Attribution 4.0](LICENSE-CONTENT), except where third-party
 terms apply.
