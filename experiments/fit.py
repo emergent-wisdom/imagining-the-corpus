@@ -1,4 +1,4 @@
-"""Train one indexed block of a study. Called by reproduce.py in a fresh directory."""
+"""Train one indexed block of a study. Called by train.py in a fresh directory."""
 
 import json
 import sys
